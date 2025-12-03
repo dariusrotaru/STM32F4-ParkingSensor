@@ -1,0 +1,43 @@
+# --- Build artifacts ---
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+# --- CubeIDE and Eclipse metadata ---
+.settings/
+.metadata/
+*.launch
+*.log
+
+# --- STM32Cube auto-generated ---
+Core/Inc/stm32f*.h
+Core/Inc/system_stm32*.h
+Core/Src/system_stm32*.c
+# Optional: uncomment these if YOU didn't write HAL code by hand
+# Drivers/
+# Middlewares/
+
+# --- VSCode integration ---
+.vscode/
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- CMake (if using STM32CubeMX CMake generators) ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# --- Backup files ---
+*~
+*.bak
